@@ -385,19 +385,18 @@ h2 {
 .home-box a:hover {
     color: #467a54;
 }
-.corpus {
+.corpus, .game-review {
     max-width: 900px;
     margin: 40px auto;
     line-height: 1.6;
 }
 
-.corpus figure {
+.corpus figure, .game-review figure {
     text-align: center;
     margin: 20px auto;
 }
 
-
-.corpus img {
+.corpus img, .game-review img {
     display: block;
     margin: 20px auto;
     max-width: 100%;
@@ -406,28 +405,63 @@ h2 {
     border-radius: 15px;
     padding: 5px;
     background-color: white;
-    text-align: center;
+    box-sizing: border-box;
+    transition: transform 0.3s ease;
 }
 
+.corpus img:hover, .game-review img:hover {
+    transform: scale(1.05);
+}
 
-.corpus figcaption {
+.corpus figcaption, .game-review figcaption {
     text-align: center;
     margin-top: 10px;
     color: #2d5a3d;
-
 }
 
-.corpus h3 {
+.corpus h3, .game-review h2 {
     text-align: center;
     color: #2d5a3d;
     font-size: 30px;
     margin-top: 30px;
     margin-bottom: 15px;
 }
-
-
-.corpus p {
+ .game-review h1 {
+    text-align: center;
+    color: #2d5a3d;
+    font-size: 38px;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+.corpus p, .game-review p {
     text-indent: 30px;
 }
+.kumu-network {
+    width: 90%;
+    margin: 30px auto;
+    text-align: center;
+}
 
+.kumu-network iframe {
+    display: block;
+    width: 100%;
+    border: 5px solid #6b8e6b;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+.game-review img {
+    width: 60%;
+    display: block;
+    margin: 20px auto;
+    border: 5px solid #6b8e6b;
+    transition: transform 0.3s ease;
+}
 
+.game-review img:hover {
+    transform: scale(1.2);
+}
+
+.game-review figcaption {
+    text-align: center;
+    font-style: italic;
+}
