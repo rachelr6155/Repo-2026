@@ -465,3 +465,26 @@ h2 {
     text-align: center;
     font-style: italic;
 }
+
+footer {
+    background-color: #2d5a3d;
+    color: #f0f5e9;
+    text-align: center;
+    padding: 10px;
+    margin-top: 40px;
+    border-radius: 20px;
+}
+
+footer a {
+    color: #f0f5e9;
+}
+
+footer p {
+    margin: 7px auto;
+    font-size: 14px;
+}
+
+footer h3 {
+    margin: 9px 0 5px;
+    font-size: 14px;
+}
