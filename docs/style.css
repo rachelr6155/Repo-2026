@@ -488,3 +488,7 @@ footer h3 {
     margin: 9px 0 5px;
     font-size: 14px;
 }
+footer hr {
+    width: 80%;
+    margin: 10px auto;
+}
